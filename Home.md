@@ -12,12 +12,14 @@ Project: Burn for Money - Website & Stats board
 ## Technical details
 |   |   |
 |---|---|
-| Hosting | Azure ([access](Access-to-Azure))
-Test: https://burnformoney-test.azurewebsites.net/ |
+| Hosting | Azure ([access](Access-to-Azure))|
 | Specific | Azure functions  |
 | Database  | ? |
 | Frontend | React.js |
 | Backend | c# |
+
+## Test server
+Test: https://burnformoney-test.azurewebsites.net/ 
 
 ### Integrations
 * Strava
