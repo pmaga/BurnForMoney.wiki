@@ -23,3 +23,4 @@ Project: Burn for Money - Website & Stats board
 * Endomondo (Not ready yet)
 * Runkeeper (Not ready yet)
 * [Contentful](Contentful)
+* Instagram
