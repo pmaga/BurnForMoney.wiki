@@ -8,7 +8,7 @@ Credentials are stored in the KeePass database.
 * Content Delivery API - access token: stored in the KeePass database.
 * Content Preview API - access token: stored in the KeePass database.
 
-How to start Contentful wqith ReactJS: https://hackernoon.com/building-a-blog-with-react-and-contentful-fd538f68f6fb
+How to start Contentful with ReactJS: https://hackernoon.com/building-a-blog-with-react-and-contentful-fd538f68f6fb
 
 ## Contentful model for BfM
 
