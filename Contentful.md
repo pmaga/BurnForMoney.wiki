@@ -1,9 +1,6 @@
 ## Access contentful
 https://app.contentful.com/spaces/r9sx20y0suod/home
-
-Use gmail account to login
-name: makingwaveskrakow@gmail.com
-pass: iudfhsauh78&*T6tfg
+Credentials are stored in the KeePass database.
 
 ## API details
 Content Space ID: r9sx20y0suod
