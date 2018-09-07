@@ -22,4 +22,4 @@ Project: Burn for Money - Website & Stats board
 * Strava
 * Endomondo (Not ready yet)
 * Runkeeper (Not ready yet)
-
+* [Contentful](Contentful)
