@@ -12,7 +12,7 @@ Project: Burn for Money - Website & Stats board
 ## Technical details
 |   |   |
 |---|---|
-| Hosting | Azure  |
+| Hosting | Azure ([access](Access to Azure)) |
 | Specific | Azure functions  |
 | Database  | ? |
 | Frontend | React.js |
