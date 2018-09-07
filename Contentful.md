@@ -1,5 +1,6 @@
 ## Access contentful
 https://app.contentful.com/spaces/r9sx20y0suod/home
+
 Credentials are stored in the KeePass database.
 
 ## API details
