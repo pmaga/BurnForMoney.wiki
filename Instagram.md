@@ -1,0 +1,1 @@
+Connected with Making Waves Krakow account. Gets photos with hashtag #bfm. 
