@@ -12,7 +12,8 @@ Project: Burn for Money - Website & Stats board
 ## Technical details
 |   |   |
 |---|---|
-| Hosting | Azure ([access](Access-to-Azure)) |
+| Hosting | Azure ([access](Access-to-Azure))
+Test: https://burnformoney-test.azurewebsites.net/ |
 | Specific | Azure functions  |
 | Database  | ? |
 | Frontend | React.js |
