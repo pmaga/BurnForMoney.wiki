@@ -35,64 +35,75 @@
 
 ## Endomondo
 
-* RUNNING
-* CYCLING_TRANSPORT
-* CYCLING_SPORT
-* MOUNTAIN_BIKING
-* SKATING
-* ROLLER_SKIING
-* SKIING_CROSS_COUNTRY
-* SKIING_DOWNHILL
-* SNOWBOARDING
-* KAYAKING
-* KITE_SURFING
-* ROWING
-* SAILING
-* WINDSURFING
-* WALKING_FITNESS
-* GOLFING
-* HIKING
-* ORIENTEERING
-* WALKING
-* RIDING
-* SWIMMING
-* CYCLING_INDOOR
-* OTHER 
-* AEROBICS 
-* BADMINTON 
-* BASEBALL 
-* BASKETBALL 
-* BOXING 
-* CLIMBING_STAIRS 
-* CRICKET 
-* ELLIPTICAL_TRAINING 
-* DANCING 
-* FENCING 
-* FOOTBALL_AMERICAN 
-* FOOTBALL_RUGBY 
-* FOOTBALL_SOCCER 
-* HANDBALL 
-* HOCKEY 
-* PILATES 
-* POLO 
-* SCUBA_DIVING 
-* SQUASH 
-* TABLE_TENNIS 
-* TENNIS 
-* VOLLEYBALL_BEACH 
-* VOLLEYBALL_INDOOR 
-* WEIGHT_TRAINING 
-* YOGA 
-* MARTIAL_ARTS 
-* GYMNASTICS 
-* STEP_COUNTER 
-* CIRCUIT_TRAINING 
-* RUNNING_TREADMILL 
-* SKATEBOARDING 
-* SURFING 
-* SNOWSHOEING 
-* WHEELCHAIR 
-* CLIMBING 
+* Aerobics
+* Badminton
+* Baseball
+* Basketball
+* Boxing
+* Canicross
+* Circuit Training
+* Climbing
+* Climbing Stairs
+* Cricket
+* Cross-Country Skiing
+* Cycling (sport)
+* Cycling (transport)
+* Dancing
+* Elliptical Training
+* Fencing
+* Fitness Walking
+* Floorball
+* Football (American)
+* Football (Rugby)
+* Football (soccer)
+* Golfing
+* Gymnastics
+* Handball
+* Hiking
+* Hockey
+* Ice Skating
+* Indoor Cycling
+* Kayaking
+* Kick Scooter
+* Kite surfing
+* Martial arts
+* Mountain biking
+* Orienteering
+* Other
+* Paddle Tennis
+* Paragliding
+* Pilates
+* Polo
+* Riding
+* Roller skating
+* Roller skiing
+* Rope jumping
+* Rowing (indoor)
+* Running
+* Sailing
+* Scuba diving
+* Skateboarding
+* Ski touring
+* Skiing, downhill
+* Snowboarding
+* Snowshoeing
+* Squash
+* Stand Up Paddling
+* Stretching
+* Surfing
+* Swimming
+* Table Tennis
+* Tennis
+* Trail Running
+* Treadmill walking
+* Treadmill running
+* Volleyball (beach)
+* Volleyball (indoor)
+* Walking
+* Weight Training
+* Wheelchair
+* Windsurfing
+* Yoga 
 
 ## Runkeeper
 
