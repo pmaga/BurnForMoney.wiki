@@ -58,74 +58,73 @@
 * SWIMMING
 * CYCLING_INDOOR
 * OTHER 
-    AEROBICS 
-    BADMINTON 
-    BASEBALL 
-    BASKETBALL 
-    BOXING 
-    CLIMBING_STAIRS 
-    CRICKET 
-    ELLIPTICAL_TRAINING 
-    DANCING 
-    FENCING 
-    FOOTBALL_AMERICAN 
-    FOOTBALL_RUGBY 
-    FOOTBALL_SOCCER 
-    HANDBALL 
-    HOCKEY 
-    PILATES 
-    POLO 
-    SCUBA_DIVING 
-    SQUASH 
-    TABLE_TENNIS 
-    TENNIS 
-    VOLLEYBALL_BEACH 
-    VOLLEYBALL_INDOOR 
-    WEIGHT_TRAINING 
-    YOGA 
-    MARTIAL_ARTS 
-    GYMNASTICS 
-    STEP_COUNTER 
-    CIRCUIT_TRAINING 
-    RUNNING_TREADMILL 
-    SKATEBOARDING 
-    SURFING 
-    SNOWSHOEING 
-    WHEELCHAIR 
-    CLIMBING 
-
+* AEROBICS 
+* BADMINTON 
+* BASEBALL 
+* BASKETBALL 
+* BOXING 
+* CLIMBING_STAIRS 
+* CRICKET 
+* ELLIPTICAL_TRAINING 
+* DANCING 
+* FENCING 
+* FOOTBALL_AMERICAN 
+* FOOTBALL_RUGBY 
+* FOOTBALL_SOCCER 
+* HANDBALL 
+* HOCKEY 
+* PILATES 
+* POLO 
+* SCUBA_DIVING 
+* SQUASH 
+* TABLE_TENNIS 
+* TENNIS 
+* VOLLEYBALL_BEACH 
+* VOLLEYBALL_INDOOR 
+* WEIGHT_TRAINING 
+* YOGA 
+* MARTIAL_ARTS 
+* GYMNASTICS 
+* STEP_COUNTER 
+* CIRCUIT_TRAINING 
+* RUNNING_TREADMILL 
+* SKATEBOARDING 
+* SURFING 
+* SNOWSHOEING 
+* WHEELCHAIR 
+* CLIMBING 
 
 ## Runkeeper
 
-Running
-  Cycling
-  Mountain Biking
-  Walking
-  Hiking
-  Downhill Skiing
-  Cross-Country Skiing
-  Snowboarding
-  Skating
-  Swimming
-  Wheelchair
-  Rowing
-  Elliptical
-  Other
-  Yoga
-  Pilates
-  CrossFit
-  Spinning
-  Zumba
-  Barre
-  Group Workout
-  Dance
-  Bootcamp
-  Boxing / MMA
-  Meditation
-  Strength Training
-  Circuit Training
-  Core Strengthening
-  Arc Trainer
-  Stairmaster / Stepwell
-  Sports
-  Nordic Walking
+* Running
+* Cycling
+* Mountain Biking
+* Walking
+* Hiking
+* Downhill Skiing
+* Cross-Country Skiing
+* Snowboarding
+* Skating
+* Swimming
+* Wheelchair
+* Rowing
+* Elliptical
+* Other
+* Yoga
+* Pilates
+* CrossFit
+* Spinning
+* Zumba
+* Barre
+* Group Workout
+* Dance
+* Bootcamp
+* Boxing / MMA
+* Meditation
+* Strength Training
+* Circuit Training
+* Core Strengthening
+* Arc Trainer
+* Stairmaster / Stepwell
+* Sports
+* Nordic Walking
