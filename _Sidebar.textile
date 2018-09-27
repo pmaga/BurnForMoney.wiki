@@ -1,5 +1,12 @@
 <ul>
-  <li>Points
+  <li>Home</li>
+  <li>Getting started
+    <ul>
+      <li><a href="https://github.com/makingwaves/BurnForMoney/wiki/Points-conversion">Points conversion</a></li>
+      <li><a href="https://github.com/makingwaves/BurnForMoney/wiki/Extra-points">Extra points</a></li>
+    </ul>
+  </li>
+  <li>How it works
     <ul>
       <li><a href="https://github.com/makingwaves/BurnForMoney/wiki/Points-conversion">Points conversion</a></li>
       <li><a href="https://github.com/makingwaves/BurnForMoney/wiki/Extra-points">Extra points</a></li>
