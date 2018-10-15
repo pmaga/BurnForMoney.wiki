@@ -23,7 +23,7 @@ We register and 'pay' for kilometres in case of activities where distance can be
 |Water sports|10min = 1pt|
 |Team sports|10min = 1pt|
 |Gym|10min = 1pt|
-|Hike|1km = 1pts|
+|Hike|10min = 1pt|
 |Fitness|10min = 1pt|
 |Other|10min = 1pt|
 
