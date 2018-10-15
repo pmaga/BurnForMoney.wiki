@@ -2,7 +2,7 @@ Burn for Money was launched at the beginning of May 2017. The idea is to collect
 
 Those who want to participate are welcome to measure all sports activities using Strava, ~~RunKeeper or Endomondo~~.
 
-#### How can I join Burn For Money?
+#### How can I join Burn for Money?
 
 Use Strava, ~~RunKeeper or Endomondo~~ app for measuring your sports activities. To join BurnForMoney do the following:
 
