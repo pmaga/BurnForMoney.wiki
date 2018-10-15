@@ -41,4 +41,4 @@ Make sure that you meet all the requirements described in the [previous article]
   }
 }
 ```
-3. Run command: `func start` to run all functions.
+3. Run command: `func start --build` to run all functions.
