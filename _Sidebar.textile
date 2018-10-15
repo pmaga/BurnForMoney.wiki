@@ -8,6 +8,7 @@
   </li>
   <li><a href="https://github.com/makingwaves/BurnForMoney/wiki/Automation">Automation</a></li>
   <li><a href="https://github.com/makingwaves/BurnForMoney/wiki/Safeguarding-passwords">Safeguarding passwords</a></li>
+  <li><a href="https://github.com/makingwaves/BurnForMoney/wiki/Design">Design</a></li>
   <li>Diagrams
     <ul>
       <li><a href="https://github.com/makingwaves/BurnForMoney/wiki/Diagram:-User-authorization---Strava">User-authorization - Strava</a></li>
