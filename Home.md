@@ -1,6 +1,6 @@
 Welcome to the BurnForMoney wiki!
 
-Environments
+### Environments
 
 - Test:
   - Website: https://burnformoney-test.azurewebsites.net/
