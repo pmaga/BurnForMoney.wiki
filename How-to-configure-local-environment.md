@@ -19,5 +19,7 @@ Make sure that you meet all the requirements described in the [previous article]
   }
 }
 ```
+3. Run `Upgrade-Local-Database.ps1` (BurnForMoney.ResourceGroup/) script to bootstrap local SQL database.
+4. Start the Azure functions host from the main project. All queues should be initialized automatically. 
 
 # Mac OS
