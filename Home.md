@@ -1,16 +1,4 @@
-Welcome to the BurnForMoney wiki!
-
-### Environments
-
-- Test:
-  - Website: https://burnformoney-test.azurewebsites.net/
-  - Api: https://burnformoneyfunc-test.azurewebsites.net/
-- Production:
-  - Website: https://bfm.makingwaves.pl/
-  - Api: https://burnformoneyfunc-prod.azurewebsites.net/
-
-
-Burn For Money was launched at the beginning of May. The idea is to collect money for charity by doing sports. The more the employees exercise, the more money will be donated to charity.
+Burn For Money was launched at the beginning of May 2017. The idea is to collect money for charity by doing sports. The more the employees exercise, the more money will be donated to charity.
 
 Those who want to participate are welcome to measure all sports activities using Strava, ~~RunKeeper or Endomondo~~.
 
