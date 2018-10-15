@@ -1,4 +1,4 @@
-## Automation
+### Automation
 
 Azure Resource Manager is used to automate environment creation. In order to create an environment from scratch, run: Deploy.{envCode}.ps1 script that is located in BurnForMoney.ResourceGroup project. The script will ask only for credentials to Azure services and they can be retrieved from KeePass database. 
 
