@@ -13,5 +13,5 @@
     </ul>
   </li>
   <li><a href="https://github.com/makingwaves/BurnForMoney/wiki/Automation">Automation</a></li>
-  <li><a href="https://github.com/makingwaves/BurnForMoney/wiki/Safeguarding-passwords">Safeguarding-passwords</a></li>
+  <li><a href="https://github.com/makingwaves/BurnForMoney/wiki/Safeguarding-passwords">Safeguarding passwords</a></li>
 </ul>
