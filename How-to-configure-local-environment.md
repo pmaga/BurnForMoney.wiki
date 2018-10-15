@@ -2,7 +2,7 @@
 
 Make sure that you meet all the requirements described in the [previous article](https://github.com/makingwaves/BurnForMoney/wiki/Requirements).
 
-1. Install all required (Azure Developer Tools, .NET Core SDK, Azure Storage Emulator, IDE) and optional packages.
+1. Install all required (Azure Developer Tools, .NET Core SDK, Azure Storage Emulator, PowerShell, IDE) and optional packages.
 2. Create `local.settings.json` file and fill it with the all mandatory settings:
 
 ```
