@@ -23,3 +23,22 @@ Make sure that you meet all the requirements described in the [previous article]
 4. Start the Azure functions host from the main project. All queues should be initialized automatically. 
 
 # Mac OS
+
+1. Install Azure Developer Tools and all optional packages.
+2. Create `local.settings.json` file and fill it with the all mandatory settings:
+
+```
+{
+  "IsEncrypted": false,
+  "Values": {
+	"FUNCTIONS_WORKER_RUNTIME": "dotnet",
+	"AzureWebJobsStorage": "<connect to dev storage account>",
+	"AzureWebJobsDashboard": "<connect to dev storage account>",
+	<all application settings with secrets retrieved from KeePass database>
+  },
+  "ConnectionStrings": {
+	"KeyVault.ConnectionString": "https://burnformoneykvtest.vault.azure.net/"
+  }
+}
+```
+3. Run command: `func start` to run all functions.
