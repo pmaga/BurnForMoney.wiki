@@ -1,29 +1,15 @@
 Welcome to the BurnForMoney wiki!
 
-Project: Burn for Money - Website & Stats board
+Environments
 
-## Project details
-|   |   |
-|---|---|
-| Project type | Internal |
-| Workbook job  |   |
+- Test:
+  - Website: https://burnformoney-test.azurewebsites.net/
+  - Api: https://burnformoneyfunc-test.azurewebsites.net/
+- Production:
+  - Website: https://bfm.makingwaves.pl/
+  - Api: https://burnformoneyfunc-prod.azurewebsites.net/
 
-
-## Technical details
-|   |   |
-|---|---|
-| Hosting | Azure ([access](Access-to-Azure))|
-| Specific | Azure functions  |
-| Database  | ? |
-| Frontend | React.js |
-| Backend | c# |
-
-## Test server
-Test: https://burnformoney-test.azurewebsites.net/ 
 
 ### Integrations
 * Strava
-* Endomondo (Not ready yet)
-* Runkeeper (Not ready yet)
-* [Contentful](Contentful)
 * Instagram
