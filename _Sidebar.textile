@@ -17,8 +17,8 @@
   <li><a href="https://github.com/makingwaves/BurnForMoney/wiki/Safeguarding-passwords">Safeguarding passwords</a></li>
   <li>Diagrams
     <ul>
-      <li>[[https://github.com/username/repository/blob/master/docs/user-authorization-strava.png|alt=user-authorization-strava]]</li>
-      <li>[[https://github.com/username/repository/blob/master/docs/collecting-activities.png|alt=collecting-activities]]</li>
+      <li><a href="https://github.com/makingwaves/BurnForMoney/wiki/Diagram:-User-authorization---Strava">User-authorization - Strava</a></li>
+      <li><a href="https://github.com/makingwaves/BurnForMoney/wiki/Diagram:-Collecting-activities">Collecting activities</a></li>
     </ul>
   </li>
 </ul>
