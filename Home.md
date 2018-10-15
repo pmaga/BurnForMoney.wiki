@@ -35,4 +35,4 @@ We register and 'pay' for kilometres in case of activities where distance can be
 
 #### How do we choose the beneficiary?
 
-Each month we draw one name from the BFM participants and the person can nominate a beneficiary who will receive the money (the person should be under care of Ogranizacja Pożytku Publicznego).
+Each month we draw one name from the BFM participants and the person can nominate a beneficiary who will receive the money (the person should be under care of [Ogranizacja Pożytku Publicznego](https://pl.wikipedia.org/wiki/Organizacja_po%C5%BCytku_publicznego)).
