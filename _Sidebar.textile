@@ -1,5 +1,5 @@
 <ul>
-  <li>Home</li>
+  <li><a href="https://github.com/makingwaves/BurnForMoney/wiki/Home">Home</a></li>
   <li>Getting started
     <ul>
       <li><a href="https://github.com/makingwaves/BurnForMoney/wiki/Requirements">Requirements</a></li>
