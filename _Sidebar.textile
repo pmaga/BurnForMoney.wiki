@@ -6,13 +6,6 @@
       <li><a href="https://github.com/makingwaves/BurnForMoney/wiki/How-to-configure-local-environment">Configure local environment</a></li>
     </ul>
   </li>
-  <li>How it works
-    <ul>
-      <li><a href="https://github.com/makingwaves/BurnForMoney/wiki/Points-conversion">Points conversion</a></li>
-      <li><a href="https://github.com/makingwaves/BurnForMoney/wiki/Extra-points">Extra points</a></li>
-      <li><a href="https://github.com/makingwaves/BurnForMoney/wiki/Sport-types">Sport types</a></li>
-    </ul>
-  </li>
   <li><a href="https://github.com/makingwaves/BurnForMoney/wiki/Automation">Automation</a></li>
   <li><a href="https://github.com/makingwaves/BurnForMoney/wiki/Safeguarding-passwords">Safeguarding passwords</a></li>
   <li>Diagrams
