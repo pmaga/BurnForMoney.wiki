@@ -15,7 +15,7 @@ Make sure that you meet all the requirements described in the [previous article]
 	<all application settings with secrets retrieved from KeePass database>
   },
   "ConnectionStrings": {
-	"KeyVault.ConnectionString": "https://burnformoneykvtest.vault.azure.net/"
+	"KeyVault.ConnectionString": "https://burnformoneykvdev.vault.azure.net/"
   }
 }
 ```
