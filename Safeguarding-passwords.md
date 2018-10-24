@@ -1,6 +1,6 @@
 ### Safeguarding passwords
 
-All passwords are stored in the [KeePass](https://keepass.info/) database, included in version control system. This database should store all credentials used by BurnForMoney projects (Azure services, APIs, etc.).
+All passwords are stored in the [KeyVault](https://docs.microsoft.com/en-us/azure/key-vault/). This store should store all credentials used by BurnForMoney projects (Azure services, APIs, etc.).
 
 Application passwords are deployed by ARM scripts to [Key Vault](https://docs.microsoft.com/en-us/azure/key-vault/) storage and should be retrieved only from this service. All apllications must be properly authorised to have an access to Key Vault services.
 
