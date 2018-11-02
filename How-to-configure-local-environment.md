@@ -17,7 +17,7 @@ Make sure that you meet all the requirements described in the [previous article]
 ## Optional
 
 1. Run events listener:
-* Authenticate ngrok: run `\src\executables\auth_ngrok.bat` and pass authentication token as parameter (stored in the KeyVault). You only need to this only one time.
+* Authenticate ngrok: run `\src\executables\auth_ngrok.bat` and pass authentication token as parameter (stored in the KeyVault). You only need to do this only one time.
 * Start ngrok tunnel: run `\src\executables\start_ngrok.bat`
 * Create a new subscription, copy forwarding url from ngrok app (it changes every time when you start up ngrok):
 ```
