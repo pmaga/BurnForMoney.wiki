@@ -5,7 +5,7 @@ Make sure that you meet all the requirements described in the [previous article]
 1. Install all required (Azure Developer Tools, .NET Core SDK, Azure Storage Emulator, PowerShell, IDE) and optional packages.
 2. Verify predefined development settings in the `local.settings.json` configuraiton file.
 3. Run `Upgrade-Local-Database.ps1` (BurnForMoney.ResourceGroup/) script to bootstrap local SQL database.
-4. Start Azure Storage Emulator
+4. Start Azure Storage Emulator.
 5. Start the Azure functions host from the main project. All queues should be initialized automatically. 
 
 # Mac OS
@@ -18,7 +18,7 @@ Make sure that you meet all the requirements described in the [previous article]
 
 1. Run events listener:
 * Authenticate ngrok: run `\src\executables\auth_ngrok.bat` and pass authentication token as parameter (stored in the KeyVault). You only need to do this only one time.
-* Start ngrok tunnel: run `\src\executables\start_ngrok.bat`
+* Start ngrok tunnel: run `\src\executables\start_ngrok.bat`.
 * Create a new subscription, copy forwarding url from ngrok app (it changes every time when you start up ngrok):
 ```
 curl -X POST \
