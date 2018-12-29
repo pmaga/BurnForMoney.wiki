@@ -10,9 +10,14 @@ Make sure that you meet all the requirements described in the [previous article]
 
 # Mac OS
 
-1. Install Azure Developer Tools and all optional packages.
-2. Verify predefined development settings in the `local.settings.json` configuraiton file.
-3. Run command: `func start --build` to run all functions.
+1. Install [.NET Core SDK](https://dotnet.microsoft.com/download)
+2. Install Azure Developer Tools: `brew tap azure/functions && brew install azure-functions-core-tools`) 
+and all optional packages.
+3. Install Azure CLI
+`brew install azure-cli`
+4. Build all projects, run `init_build.sh` script. Change the region to 'US' in case of problems (https://github.com/Azure/azure-functions-host/issues/3525)
+5. Verify predefined development settings in the `local.settings.json` configuration file.
+6. Run command: `func start --build` to run all functions.
 
 ## Optional
 
