@@ -17,7 +17,8 @@ and all optional packages.
 `brew install azure-cli`
 4. Build all projects, run `init_build.sh` script. Change the region to 'US' in case of problems (https://github.com/Azure/azure-functions-host/issues/3525)
 5. Verify predefined development settings in the `local.settings.json` configuration file.
-6. Run command: `func start --build` to run all functions.
+6. Login to your Azure account: `az login`.
+7. Run command: `func start --build` to run all functions.
 
 ## Optional
 
