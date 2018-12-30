@@ -19,7 +19,7 @@ and all optional packages.
 5. Verify predefined development settings in the `local.settings.json` configuration file.
 6. Start local emulator. First, install Azurite (`~/azurite/install.sh`), then run it (`~/azurite/start.sh`)
 7. Login to your Azure account: `az login`.
-8. Run command: `func start --build` to run all functions.
+8. Run command: `func start --build` to run all functions from the selected function app.
 
 ## Optional
 
