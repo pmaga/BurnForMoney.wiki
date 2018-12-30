@@ -1,14 +1,12 @@
 Burn for Money was launched at the beginning of May 2017. The idea is to collect money for charity by doing sports. The more the employees exercise, the more money will be donated to charity.
 
-Those who want to participate are welcome to measure all sports activities using Strava, ~~RunKeeper or Endomondo~~.
+Those who want to participate are welcome to measure all sports activities using Strava.
 
 #### How can I join Burn for Money?
 
-Use Strava, ~~RunKeeper or Endomondo~~ app for measuring your sports activities. To join BurnForMoney do the following:
+Use Strava app for measuring your sports activities. To join BurnForMoney do the following:
 
 * Strava - [Authorize](http://bfm.makingwaves.pl/strava) your account to connect your Strava profile with BurnForMoney application. Optionally join [Burn for Money club](https://www.strava.com/clubs/195737?oq=Burn). 
-* ~~RunKeeper - invite Making Waves Krakow to your friends~~
-* ~~Endomondo - invite Making Waves Krakow to your friends~~
 
 #### How are the points calculated?
 
