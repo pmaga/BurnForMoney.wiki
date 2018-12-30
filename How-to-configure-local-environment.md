@@ -3,7 +3,7 @@
 Make sure that you meet all the requirements described in the [previous article](https://github.com/makingwaves/BurnForMoney/wiki/Requirements).
 
 1. Install all required (Azure Developer Tools, .NET Core SDK, Azure Storage Emulator, PowerShell, IDE) and optional packages.
-2. Verify predefined development settings in the `local.settings.json` configuraiton file.
+2. Verify predefined development settings in the `local.settings.json` configuration file.
 3. Run `Upgrade-Local-Database.ps1` (BurnForMoney.ResourceGroup/) script to bootstrap local SQL database.
 4. Start Azure Storage Emulator.
 5. Start the Azure functions host from the main project. All queues should be initialized automatically. 
@@ -17,15 +17,15 @@ and all optional packages.
 `brew install azure-cli`
 4. Build all projects, run `init_build.sh` script. Change the region to 'US' in case of problems (https://github.com/Azure/azure-functions-host/issues/3525)
 5. Verify predefined development settings in the `local.settings.json` configuration file.
-6. Start local emulator. First, install Azurite (`~/azurite/install.sh`), then run it (`~/azurite/start.sh`)
+6. Start local emulator. First, install Azurite (`~/addons/azurite/install.sh`), then run it (`~/addons/azurite/start.sh`)
 7. Login to your Azure account: `az login`.
 8. Run command: `func start --build` to run all functions from the selected function app.
 
 ## Optional
 
 1. Run events listener:
-* Authenticate ngrok: run `\src\executables\auth_ngrok.bat` and pass authentication token as parameter (stored in the KeyVault). You only need to do this only one time.
-* Start ngrok tunnel: run `\src\executables\start_ngrok.bat`.
+* Authenticate ngrok: run `addons\executables\auth_ngrok.sh` and pass authentication token as a parameter (stored in the KeyVault). You only need to do this only one time.
+* Start ngrok tunnel: run `addons\executables\start_ngrok.sh`.
 * Create a new subscription, copy forwarding url from ngrok app (it changes every time when you start up ngrok):
 ```
 curl -X POST \
