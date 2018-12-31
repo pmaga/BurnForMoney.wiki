@@ -29,7 +29,7 @@ and all optional packages.
 * Create a new subscription, copy forwarding url from ngrok app (it changes every time when you start up ngrok):
 ```
 curl -X POST \
-  http://localhost:7071/api/strava/subscription/create \
+  http://localhost:7072/api/strava/subscription/create \
   -d '{
 	"hostname": "https://e4b3f0e6.ngrok.io"
 }'
