@@ -1,1 +1,0 @@
-* Activate and deactivate athlete
