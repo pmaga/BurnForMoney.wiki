@@ -6,7 +6,8 @@ Make sure that you meet all the requirements described in the [previous article]
 2. Verify predefined development settings in the `local.settings.json` configuration file.
 3. Run `Upgrade-Local-Database.ps1` (BurnForMoney.ResourceGroup/) script to bootstrap local SQL database.
 4. Start Azure Storage Emulator.
-5. Start the Azure functions host from the main project. All queues should be initialized automatically. 
+5. Initialize SQL database, run `~/src/ResourceGroup/_Deploy.Dev.ps1` script.
+6. Start the Azure functions host from the main project. All queues should be initialized automatically. 
 
 # Mac OS
 
