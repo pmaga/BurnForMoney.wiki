@@ -6,6 +6,11 @@
       <li><a href="https://github.com/makingwaves/BurnForMoney/wiki/How-to-configure-local-environment">Configure local environment</a></li>
     </ul>
   </li>
+  <li>How to
+    <ul>
+      <li><a href="https://github.com/makingwaves/BurnForMoney/wiki/How-to-activate-deactivate-athlete">Activate/deactivate athlete</a></li>
+    </ul>
+  </li>
   <li><a href="https://github.com/makingwaves/BurnForMoney/wiki/Automation">Automation</a></li>
   <li><a href="https://github.com/makingwaves/BurnForMoney/wiki/Safeguarding-passwords">Safeguarding passwords</a></li>
   <li><a href="https://github.com/makingwaves/BurnForMoney/wiki/Design">Design</a></li>
