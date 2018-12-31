@@ -18,15 +18,15 @@ and all optional packages.
 `brew install azure-cli`
 4. Build all projects, run `init_build.sh` script. Change the region to 'US' in case of problems (https://github.com/Azure/azure-functions-host/issues/3525)
 5. Verify predefined development settings in the `local.settings.json` configuration file.
-6. Start local emulator. First, install Azurite (`~/addons/azurite/install.sh`), then run it (`~/addons/azurite/start.sh`)
+6. Start local emulator. First, install Azurite (`~/src/scripts/install_azurite.sh`), then run it (`~/src/scripts/run_azurite_emulator.sh`)
 7. Login to your Azure account: `az login`.
-8. Run command: `func start --build` to run all functions from the selected function app.
+8. Start all functions (`~/src/scripts/run.sh`) or run command: `func start --build` to run all functions from the selected function app.
 
 ## Optional
 
 1. Run Strava events listener:
-* Authenticate ngrok: run `addons\executables\auth_ngrok.sh` and pass authentication token as a parameter (stored in the KeyVault). You only need to do this only one time.
-* Start ngrok tunnel: run `addons\executables\start_ngrok.sh`.
+* Authenticate ngrok: run `~/src/scripts/auth_ngrok.sh` and pass authentication token as a parameter (stored in the KeyVault). You only need to do this only one time.
+* Start ngrok tunnel: run `~/src/scripts/run_ngrok.sh 7072`.
 * Create a new subscription, copy forwarding url from ngrok app (it changes every time when you start up ngrok):
 ```
 curl -X POST \
