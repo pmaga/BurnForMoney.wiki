@@ -23,7 +23,7 @@ and all optional packages.
 
 ## Optional
 
-1. Run events listener:
+1. Run Strava events listener:
 * Authenticate ngrok: run `addons\executables\auth_ngrok.sh` and pass authentication token as a parameter (stored in the KeyVault). You only need to do this only one time.
 * Start ngrok tunnel: run `addons\executables\start_ngrok.sh`.
 * Create a new subscription, copy forwarding url from ngrok app (it changes every time when you start up ngrok):
