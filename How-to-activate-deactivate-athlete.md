@@ -8,7 +8,7 @@ POST https://bfmfunc-strava-prod.azurewebsites.net/api/support/athlete/{athleteI
 {code}: authorization code
 ````
 
-#### How to dectivate athlete
+#### How to deactivate athlete
 
 The athlete may be deactivated (for example after leaving the job). This will stop collecting data about new activities, but it does not permanently remove historical data. In addition, the athlete can [deauthorize](https://support.strava.com/hc/en-us/articles/216918807-Changing-Personal-Settings) the application to acquire data which results in the same effect.
 
