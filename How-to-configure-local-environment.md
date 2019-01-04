@@ -20,7 +20,7 @@ and all optional packages.
 5. Verify predefined development settings in the `local.settings.json` configuration file.
 6. Start local emulator. First, install Azurite (`~/src/scripts/install_azurite.sh`), then run it (`~/src/scripts/run_azurite_emulator.sh`)
 7. Pull docker image first (`~/addons/sql/docker_pull_image.sh`) and then run it (`~/addons/sql/docker_run.sh`). Remember to change a connection string in the `local.settings.json` if it is required.
-8. Create and migrate database to the newest version. Create database (`CREATE DATABASE BurnForMoney`) and then run all scripts from `ResourceGroup` (~/src/ResourceGroup/SqlScripts`).
+8. Create and migrate database to the newest version. Create database (`CREATE DATABASE BurnForMoney`) and then run all scripts from `ResourceGroup` (`~/src/ResourceGroup/SqlScripts`).
 8. Login to your Azure account: `az login`.
 9. Start all functions (`~/src/scripts/run.sh`) or run command: `func start --build` to run all functions from the selected function app.
 
