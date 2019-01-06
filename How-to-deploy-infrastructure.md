@@ -1,5 +1,5 @@
 ### Requirements
-* [PowerShell](https://github.com/PowerShell/PowerShell). For Linux/MacOs additional installation of `Az` module is required. Open PowerShell console (`pwsh`), type `Install-Module -Name Az` and after installation is complete, enable AzureRM aliases: `Enable-AzureRmAlias`.
+* [PowerShell](https://github.com/PowerShell/PowerShell). Linux/MacOs requires an additional installation of `Az` module is required. Open PowerShell console (`pwsh`), type `Install-Module -Name Az` and after installation is complete, enable AzureRM aliases: `Enable-AzureRmAlias`.
 * [Azure CLI](https://docs.microsoft.com/en-us/cli/azure/install-azure-cli?view=azure-cli-latest)
 
 ### How to deploy Azure resources?
