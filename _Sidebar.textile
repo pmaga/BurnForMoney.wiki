@@ -9,6 +9,7 @@
   <li>How to
     <ul>
       <li><a href="https://github.com/makingwaves/BurnForMoney/wiki/How-to-activate-deactivate-athlete">Activate/deactivate athlete</a></li>
+      <li><a href="https://github.com/makingwaves/BurnForMoney/wiki/How-to-deploy-infrastructure">Deploy Azure resources</a></li>
     </ul>
   </li>
   <li><a href="https://github.com/makingwaves/BurnForMoney/wiki/Automation">Automation</a></li>
