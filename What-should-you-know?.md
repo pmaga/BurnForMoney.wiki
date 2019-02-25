@@ -1,3 +1,5 @@
+The application architecture is relatively simple, but you should have a minimum basic knowledge of the topics listed below to be able to fluently work with this solution
+
 1. [Domain Driven Design](http://dddcommunity.org/)
 2. [Event sourcing](https://martinfowler.com/eaaDev/EventSourcing.html)
 * [Versioning](https://leanpub.com/esversioning/read)
