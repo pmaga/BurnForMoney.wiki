@@ -4,6 +4,7 @@
     <ul>
       <li><a href="https://github.com/makingwaves/BurnForMoney/wiki/Requirements">Requirements</a></li>
       <li><a href="https://github.com/makingwaves/BurnForMoney/wiki/How-to-configure-local-environment">Configure local environment</a></li>
+      <li><a href="https://github.com/makingwaves/BurnForMoney/wiki/What-should-you-know%3F">What should you know?</a></li>
     </ul>
   </li>
   <li>How to
