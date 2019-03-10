@@ -10,7 +10,7 @@ Use Strava app for measuring your sports activities. To join BurnForMoney do the
 
 #### How are the points calculated?
 
-We register and 'pay' for kilometres in case of activities where distance can be easily determined and for time in case of other activities. The point system is as follows:
+We register and 'pay' for kilometers in case of activities where distance can be easily determined and for time in case of other activities. The point system is as follows:
 
 |Category|Conversion|
 |---|---|
@@ -24,10 +24,6 @@ We register and 'pay' for kilometres in case of activities where distance can be
 |Hike|10min = 1pt|
 |Fitness|10min = 1pt|
 |Other|10min = 1pt|
-
-*Extra points*
-
-* +5 pts for every 50 points earned
 
 **Making Waves pays 100 zł for each 500 points.**
 
